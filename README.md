@@ -1,9 +1,12 @@
 # MIS COLLABRIX
 
-Hackathon discovery and collaboration portal. React + Vite frontend. See Render deployment instructions below.
+Responsive hackathon discovery and collaboration portal built with React + Vite.
 
 ## Run locally
-`npm install` then `npm run dev`.
+Install Node.js 20+, run `npm install`, then `npm run dev`.
 
-## Deploy
-Use Render Blueprint and approve the included `render.yaml` after the source files are added.
+## Deploy on Render
+Open Render → New + → Blueprint, connect this repository, and approve the included render.yaml. Render builds the Vite app and publishes dist.
+
+## Demo
+Click **Explore demo**. Demo interactions are stored in browser localStorage. This is a frontend prototype; it does not yet use a shared backend/database. Do not enter real student data.
