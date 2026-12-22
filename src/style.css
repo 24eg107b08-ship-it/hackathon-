@@ -110,3 +110,18 @@ body,.app-shell{background:#090b12;color:#f4f4f7}
 .hero-animated-art{display:grid;place-items:center;min-height:440px;position:relative;isolation:isolate}.collabrix-animated-picture{width:min(100%,650px);height:auto;display:block;filter:drop-shadow(0 24px 55px #6f55ff55);animation:pictureHover 7s ease-in-out infinite;position:relative;z-index:1}.hero-animated-art .note-top{top:5%;left:2%;z-index:2}.hero-animated-art .note-bottom{right:-1%;bottom:12%;z-index:2}.hero-animated-art .visual-coord{bottom:0;left:8%;z-index:2}@keyframes pictureHover{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-12px) scale(1.015)}}
 @media(max-width:650px){.hero-animated-art{min-height:280px}.hero-animated-art .note-top{top:0;left:0}.hero-animated-art .note-bottom{right:0;bottom:5%}.collabrix-animated-picture{width:100%}}
 @media(prefers-reduced-motion:reduce){.collabrix-animated-picture{animation:none}}
+
+/* Keyboard-reactive motion: every key press sends a quick pulse through the interface */
+.app-shell[data-key-pulse="a"] .hero-animated-art,.app-shell[data-key-pulse="a"] .event-art,.app-shell[data-key-pulse="a"] .logo-box,.app-shell[data-key-pulse="a"] .collab-cross,.app-shell[data-key-pulse="a"] .visual-note{animation:keyboardPulseA .48s cubic-bezier(.2,.8,.2,1)}
+.app-shell[data-key-pulse="b"] .hero-animated-art,.app-shell[data-key-pulse="b"] .event-art,.app-shell[data-key-pulse="b"] .logo-box,.app-shell[data-key-pulse="b"] .collab-cross,.app-shell[data-key-pulse="b"] .visual-note{animation:keyboardPulseB .48s cubic-bezier(.2,.8,.2,1)}
+.app-shell[data-key-pulse="a"] .collabrix-animated-picture{animation:keyboardPictureA .55s ease-out}
+.app-shell[data-key-pulse="b"] .collabrix-animated-picture{animation:keyboardPictureB .55s ease-out}
+.app-shell[data-key-pulse="a"] .event-card{animation:keyboardCardA .42s ease-out}
+.app-shell[data-key-pulse="b"] .event-card{animation:keyboardCardB .42s ease-out}
+@keyframes keyboardPulseA{0%{filter:brightness(1);scale:1}35%{filter:brightness(1.45) drop-shadow(0 0 15px #9b8cff99);scale:1.025}100%{filter:brightness(1);scale:1}}
+@keyframes keyboardPulseB{0%{filter:brightness(1);scale:1}35%{filter:brightness(1.4) drop-shadow(0 0 17px #c8ff3d88);scale:1.025}100%{filter:brightness(1);scale:1}}
+@keyframes keyboardPictureA{0%{transform:translateY(0) rotate(0) scale(1)}45%{transform:translateY(-13px) rotate(-1deg) scale(1.045)}100%{transform:translateY(0) rotate(0) scale(1)}}
+@keyframes keyboardPictureB{0%{transform:translateY(0) rotate(0) scale(1)}45%{transform:translateY(-13px) rotate(1deg) scale(1.045)}100%{transform:translateY(0) rotate(0) scale(1)}}
+@keyframes keyboardCardA{0%{filter:brightness(1)}40%{filter:brightness(1.18) drop-shadow(0 0 9px #9b8cff55)}100%{filter:brightness(1)}}
+@keyframes keyboardCardB{0%{filter:brightness(1)}40%{filter:brightness(1.18) drop-shadow(0 0 9px #c8ff3d44)}100%{filter:brightness(1)}}
+@media(prefers-reduced-motion:reduce){.app-shell[data-key-pulse] .hero-animated-art,.app-shell[data-key-pulse] .event-art,.app-shell[data-key-pulse] .logo-box,.app-shell[data-key-pulse] .collab-cross,.app-shell[data-key-pulse] .visual-note,.app-shell[data-key-pulse] .collabrix-animated-picture,.app-shell[data-key-pulse] .event-card{animation:none!important}}
