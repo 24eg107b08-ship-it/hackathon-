@@ -257,3 +257,38 @@ body{background:#080a13}
 .event-card:hover .art-symbol{transform:translateY(-5px) scale(1.08);filter:drop-shadow(0 0 18px #a99cff99)}
 @keyframes photoSymbolFloat{0%,100%{translate:0 0;rotate:-2deg}50%{translate:0 -8px;rotate:2deg}}
 @media(prefers-reduced-motion:reduce){.event-art .event-picture,.event-art .art-symbol{transition:none;animation:none}}
+
+
+/* Distinct cosmic CTA themes: event registration and team discovery */
+.dialog .full-btn{
+  position:relative;overflow:hidden;
+  background:linear-gradient(110deg,#8b5cf6 0%,#6557e8 48%,#3978d8 100%);
+  color:#fff;border:1px solid #b7a8ff88;
+  box-shadow:0 8px 28px #765cff44,inset 0 1px #ffffff35;
+  font-weight:700;letter-spacing:.01em;
+  transition:transform .25s,box-shadow .25s,filter .25s;
+}
+.dialog .full-btn:before{
+  content:"";position:absolute;inset:-60% auto -60% -35%;width:24%;
+  background:linear-gradient(90deg,transparent,#ffffff55,transparent);
+  transform:rotate(20deg);animation:registerShimmer 4s ease-in-out infinite;
+  pointer-events:none;
+}
+.dialog .full-btn:hover{
+  transform:translateY(-3px);filter:brightness(1.13);
+  box-shadow:0 13px 34px #8b5cf677,0 0 0 3px #a99cff22;
+}
+.dialog .full-btn:active{transform:translateY(0) scale(.985)}
+.collab-copy .black-btn{
+  background:linear-gradient(115deg,#282044,#34275f 55%,#173a50);
+  color:#f8f7ff;border:1px solid #a99cff88;
+  box-shadow:0 8px 26px #7c63ff30,inset 0 1px #ffffff18;
+}
+.collab-copy .black-btn:hover{
+  background:linear-gradient(115deg,#463078,#493b91 55%,#17617a);
+  border-color:#75e8ff;box-shadow:0 13px 34px #7866ff55,0 0 22px #55e6ff22;
+  transform:translateY(-3px);
+}
+.collab-copy .black-btn:active{transform:translateY(0) scale(.98)}
+@keyframes registerShimmer{0%,65%,100%{left:-35%}82%{left:125%}}
+@media(prefers-reduced-motion:reduce){.dialog .full-btn:before{animation:none}}
