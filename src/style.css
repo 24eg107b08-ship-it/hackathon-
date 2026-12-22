@@ -231,3 +231,16 @@ body{background:#080a13}
 .faq-grid p{font-size:11px;line-height:1.75;color:#aeb2c2;margin:0}
 @media(max-width:900px){.how-section,.faq-section{padding-left:25px;padding-right:25px}.features-section{padding-left:25px;padding-right:25px;gap:35px}}
 @media(max-width:650px){.how-section,.faq-section{padding:65px 18px}.how-grid,.faq-grid{grid-template-columns:1fr}.how-card{min-height:225px}.features-section{padding:60px 20px;grid-template-columns:1fr;gap:28px}.features-intro h2{font-size:42px}}
+
+
+/* Darken the "Don't build alone" collaboration section */
+.collab-section{
+  background:radial-gradient(ellipse at 18% 50%,#29224f 0%,#171a2a 42%,#0c101b 100%);
+  color:#f4f4f7;
+  border-top:1px solid #a99cff33;
+  border-bottom:1px solid #a99cff33;
+}
+.collab-section .collab-copy h2{color:#f4f4f7}
+.collab-section .collab-copy h2 em{color:#a99cff}
+.collab-section .collab-copy p{color:#b9bdce}
+.collab-section .collab-label{color:#d9d5ff}
