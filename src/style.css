@@ -21,3 +21,30 @@ body,.app-shell{background:#090b12;color:#f4f4f7}
 .footer{color:#f4f4f7}.footer>span{color:#85899a}.subpage{color:#f4f4f7}.sub-intro{color:#a4a8b8}.team-card,.saved-row{background:#141824;border-color:#292e3d;color:#f4f4f7}.team-card p,.team-card small,.saved-row small,.saved-row p{color:#a2a6b5}.team-card button{color:#b2a8ff}.saved-row h3{color:#f4f4f7}.saved-row>button{color:#f4f4f7}.saved-icon.lime{background:#c8ff3d;color:#10130a}.saved-icon.blue{background:#596aa9;color:white}.saved-icon.pink{background:#914d70;color:white}.saved-icon.orange{background:#a76539;color:white}.saved-icon.purple{background:#6353a5;color:white}.saved-icon.yellow{background:#9a7c2e;color:white}
 .dialog{background:#151927;color:#f4f4f7;border:1px solid #35394b}.dialog-close{background:#292e40;color:#f4f4f7}.dialog p{color:#a4a8b8}.dialog label{color:#d6d8e2}.dialog input,.dialog select,.dialog textarea{background:#0d111c;border-color:#383d50;color:#f4f4f7}.dialog input::placeholder,.dialog textarea::placeholder{color:#777d91}.detail-grid span{color:#999eb0}.detail-grid b{color:#f4f4f7}.demo-btn{color:#b5aaff}.nav-links.show{background:#0d101a}.nav-links button:hover{background:#25233d}
 @media(max-width:650px){.nav-links.show{background:#0d101a}.hero-new{background:radial-gradient(ellipse at 75% 65%,#29245c 0%,#15172b 40%,#0d101a 85%)}}
+
+
+/* Unified midnight palette: remove the leftover pastel colours */
+:root{--night:#090b12;--surface:#141824;--surface-raised:#1b2030;--violet:#9b8cff;--violet-deep:#6556dc;--electric:#c8ff3d;--text:#f4f4f7;--muted-text:#a4a8b8}
+.logo-box{background:linear-gradient(135deg,#9b8cff,#6556dc);color:#fff}
+.word-accent,.hero-copy h1 em,.section-heading h2 em,.collab-copy h2 em,.dialog h2 em{color:#a99cff}
+.hero-shape{background:linear-gradient(135deg,#a99cff 0%,#6858e8 60%,#4938bd 100%);box-shadow:24px 26px 0 #c8ff3d}
+.ticker{background:#24203f;color:#eae7ff;border-top:1px solid #40376e;border-bottom:1px solid #40376e}.ticker-track b{color:#c8ff3d}
+/* Event artwork now uses coordinated dark jewel tones */
+.event-art.lime{background:radial-gradient(circle at 50% 45%,#384b2b,#18251c 72%);color:#c8ff3d}
+.event-art.blue{background:radial-gradient(circle at 50% 45%,#293b70,#151d36 72%);color:#9bb6ff}
+.event-art.pink{background:radial-gradient(circle at 50% 45%,#63304f,#29182e 72%);color:#f1a5d2}
+.event-art.orange{background:radial-gradient(circle at 50% 45%,#70452c,#2c201b 72%);color:#ffbd83}
+.event-art.purple{background:radial-gradient(circle at 50% 45%,#483b83,#211b3e 72%);color:#c4b7ff}
+.event-art.yellow{background:radial-gradient(circle at 50% 45%,#655222,#292315 72%);color:#f7d878}
+.art-grid{background-image:linear-gradient(#ffffff0b 1px,transparent 1px),linear-gradient(90deg,#ffffff0b 1px,transparent 1px)}
+.format-pill{background:#0d101bdc;border:1px solid #ffffff20;color:#e9e9f3}.save-btn{background:#0d101bdc;border:1px solid #ffffff20;color:#c8ff3d}
+.event-tags span{background:#282344;color:#c4baff;border:1px solid #40366d}
+.collab-section{background:radial-gradient(ellipse at 25% 50%,#29234f 0%,#17152b 62%,#11131e 100%);color:#f5f4ff;border-top:1px solid #302a50;border-bottom:1px solid #302a50}
+.collab-circle{border-color:#756aa9}.collab-cross{color:#a99cff;text-shadow:0 0 35px #8c7aff55}.collab-label{color:#c7c3e0}.collab-copy h2 em{color:#c8ff3d}
+.host-strip{background:linear-gradient(110deg,#080a11,#17142d 65%,#0b0d16)}
+.metrics{background:transparent}.metrics strong{color:#f4f4f7}.metrics sup,.metric-note{color:#a99cff}
+.avatar-stack span:nth-child(1){background:#51458c;color:#fff}.avatar-stack span:nth-child(2){background:#71415f;color:#fff}.avatar-stack span:nth-child(3){background:#42634e;color:#fff}.avatar-stack span:nth-child(4){background:#c8ff3d;color:#111}
+.category-row button.cat-active{background:#8f80ff;border-color:#8f80ff;color:#10111b}.login-btn{background:#8f80ff;border-color:#8f80ff;color:#10111b}.user-chip{background:#c8ff3d;color:#10111b}
+.black-btn:hover{background:#7868ed}.visual-note svg,.event-bottom svg,.card-link svg{color:#c8ff3d}
+.team-card>svg{color:#a99cff}.team-card button{color:#c1b7ff}.saved-icon.lime{background:#354b2a;color:#c8ff3d}.saved-icon.blue{background:#26375e;color:#9bb6ff}.saved-icon.pink{background:#512940;color:#f1a5d2}.saved-icon.orange{background:#563522;color:#ffbd83}.saved-icon.purple{background:#3a306b;color:#c4b7ff}.saved-icon.yellow{background:#55451e;color:#f7d878}
+.dialog-close{background:#292e40;color:#f4f4f7}.dialog input:focus,.dialog select:focus,.dialog textarea:focus,.search-field:focus-within{border-color:#9b8cff;box-shadow:0 0 0 2px #9b8cff22}
