@@ -202,3 +202,32 @@ body{background:#080a13}
 @keyframes pageEnter{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
 @media(max-width:650px){.hero-new:before{width:330px;height:330px;right:-18%;top:30%}.event-card:hover{transform:translateY(-4px)}}
 @media(prefers-reduced-motion:reduce){.app-shell:after,.hero-new:before,.hero-copy h1,.hero-description,.hero-buttons,.visual-note,.event-card,.collab-art,.subpage{animation:none!important}.event-card:hover,.team-card:hover,.saved-row:hover{transform:none}}
+
+/* Helpful content sections */
+.how-section,.features-section,.faq-section{max-width:1240px;margin:0 auto;padding:100px 0}
+.how-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.how-card{position:relative;overflow:hidden;min-height:270px;padding:28px;border:1px solid #34384d;border-radius:15px;background:linear-gradient(145deg,#1c2031,#111522);transition:transform .3s,border-color .3s,box-shadow .3s}
+.how-card:hover{transform:translateY(-8px);border-color:#a99cff;box-shadow:0 20px 45px #0005}
+.how-number{position:absolute;right:22px;top:20px;font:11px 'DM Mono';color:#777b98}
+.how-icon{width:48px;height:48px;border-radius:13px;display:grid;place-items:center;background:#a99cff20;color:#c8ff3d;border:1px solid #a99cff44}
+.how-card h3{font:600 25px 'Space Grotesk';margin:25px 0 8px}
+.how-card p,.features-intro p{font-size:12px;line-height:1.8;color:#aeb2c2;max-width:330px}
+.how-foot{display:block;margin-top:24px;font:9px 'DM Mono';letter-spacing:1px;color:#a99cff}
+.features-section{max-width:none;padding:85px max(calc((100% - 1240px)/2),5%);display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;background:linear-gradient(120deg,#17172c,#101522 70%,#111c28);border-top:1px solid #a99cff22;border-bottom:1px solid #a99cff22}
+.features-intro h2{font:700 50px/.98 'Space Grotesk';letter-spacing:-2px;margin:18px 0}
+.features-intro h2 em{font-style:normal;color:#a99cff}
+.feature-list{display:grid;gap:12px}
+.feature-list>div{display:flex;gap:16px;align-items:flex-start;padding:18px;border:1px solid #35394e;border-radius:12px;background:#ffffff05;transition:transform .25s,border-color .25s}
+.feature-list>div:hover{transform:translateX(6px);border-color:#a99cff88}
+.feature-list>div>svg{flex:none;color:#c8ff3d;margin-top:2px}
+.feature-list b,.feature-list small{display:block}
+.feature-list b{font:600 15px 'Space Grotesk'}
+.feature-list small{font-size:11px;line-height:1.6;color:#a4a8b8;margin-top:5px}
+.faq-section{padding-top:95px;padding-bottom:110px}
+.faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.faq-grid article{padding:22px 24px;border:1px solid #34384d;border-radius:12px;background:#151927;transition:border-color .25s,transform .25s}
+.faq-grid article:hover{border-color:#a99cff88;transform:translateY(-3px)}
+.faq-grid h3{font:600 16px 'Space Grotesk';margin:0 0 9px}
+.faq-grid p{font-size:11px;line-height:1.75;color:#aeb2c2;margin:0}
+@media(max-width:900px){.how-section,.faq-section{padding-left:25px;padding-right:25px}.features-section{padding-left:25px;padding-right:25px;gap:35px}}
+@media(max-width:650px){.how-section,.faq-section{padding:65px 18px}.how-grid,.faq-grid{grid-template-columns:1fr}.how-card{min-height:225px}.features-section{padding:60px 20px;grid-template-columns:1fr;gap:28px}.features-intro h2{font-size:42px}}
