@@ -143,3 +143,62 @@ body,.app-shell{background:#090b12;color:#f4f4f7}
 /* Keep the hero "Explore the Opportunities" button dark */
 .hero-buttons .black-btn{background:#080a11;color:#f4f4f7;border:1px solid #39334f;box-shadow:0 8px 24px #0005}
 .hero-buttons .black-btn:hover{background:#17132b;color:#fff;border-color:#9b8cff;box-shadow:0 10px 28px #7c6bff35}
+
+
+/* 2026 COSMIC MOTION THEME — layered glow, depth and playful interactions */
+:root{--cosmic-violet:#9b8cff;--cosmic-cyan:#55e6ff;--cosmic-pink:#ff75c8}
+html{scroll-behavior:smooth}
+body{background:#080a13}
+.app-shell{isolation:isolate;position:relative;background:radial-gradient(ellipse at 12% 8%,#25204b55,transparent 32%),radial-gradient(ellipse at 88% 38%,#17304a33,transparent 30%),#090b12}
+.app-shell:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.22;background-image:radial-gradient(1px 1px at 8% 18%,#fff 98%,transparent),radial-gradient(1.5px 1.5px at 24% 72%,#b9aaff 98%,transparent),radial-gradient(1px 1px at 47% 33%,#fff 98%,transparent),radial-gradient(1px 1px at 69% 84%,#65eaff 98%,transparent),radial-gradient(1.5px 1.5px at 91% 22%,#fff 98%,transparent);background-size:270px 230px;animation:starFloat 35s linear infinite}
+.topbar{backdrop-filter:blur(18px);background:#0b0e19eF;box-shadow:0 8px 35px #0002}
+.logo-box{box-shadow:0 0 22px #a99cff45;transition:transform .35s,box-shadow .35s}
+.wordmark:hover .logo-box{transform:rotate(-12deg) scale(1.1);box-shadow:0 0 30px #a99cff99}
+.nav-links button{transition:background .25s,color .25s,transform .25s}
+.nav-links button:hover{transform:translateY(-2px)}
+.hero-new{background:radial-gradient(ellipse at 78% 48%,#44358a66 0%,#1c1b3b 27%,#101321 61%,#0b0e18 100%)}
+.hero-new:before{content:"";position:absolute;width:560px;height:560px;right:7%;top:5%;border-radius:50%;background:conic-gradient(from 0deg,transparent,#a99cff22,transparent,#55e6ff18,transparent);filter:blur(22px);animation:heroNebula 24s linear infinite;pointer-events:none}
+.hero-copy h1{animation:heroTextIn .9s cubic-bezier(.2,.8,.2,1) both}
+.hero-description{animation:heroTextIn .9s .12s both}
+.hero-buttons{animation:heroTextIn .9s .22s both}
+.black-btn,.lime-btn,.host-btn,.login-btn{transition:transform .25s,box-shadow .25s,background .25s,border-color .25s}
+.black-btn:hover,.lime-btn:hover,.host-btn:hover,.login-btn:hover{transform:translateY(-3px);box-shadow:0 12px 32px #9b8cff35}
+.black-btn:active,.lime-btn:active,.host-btn:active,.login-btn:active{transform:translateY(1px) scale(.98)}
+.hero-animated-art .visual-note{animation:floatBadge 4s ease-in-out infinite}
+.hero-animated-art .note-bottom{animation-delay:-2s}
+.event-card{border-radius:15px;overflow:hidden;background:linear-gradient(150deg,#191d2d,#111522);border-color:#34364d;box-shadow:0 10px 35px #0002;animation:cardEnter .7s both}
+.event-card:nth-child(2){animation-delay:.08s}.event-card:nth-child(3){animation-delay:.16s}.event-card:nth-child(4){animation-delay:.24s}.event-card:nth-child(5){animation-delay:.32s}.event-card:nth-child(6){animation-delay:.4s}
+.event-card:hover{transform:translateY(-10px) scale(1.012);border-color:#9b8cff88;box-shadow:0 22px 55px #0006,0 0 28px #8b7cff20}
+.event-art{isolation:isolate}
+.event-art:after{content:"";position:absolute;inset:-70%;background:linear-gradient(110deg,transparent 43%,#ffffff25 50%,transparent 57%);transform:translateX(-70%) rotate(12deg);transition:transform .8s;z-index:1;pointer-events:none}
+.event-card:hover .event-art:after{transform:translateX(70%) rotate(12deg)}
+.art-symbol{filter:drop-shadow(0 8px 20px #0002)}
+.event-card:hover .art-symbol{animation:symbolBounce .55s ease}
+.save-btn{transition:transform .25s,background .25s}.save-btn:hover{transform:scale(1.16) rotate(12deg);background:#c8ff3d;color:#111}
+.category-row button{transition:all .25s}.category-row button:hover{transform:translateY(-2px);border-color:#a99cff;color:#fff}
+.search-field:focus-within,.category-select:focus-within{border-color:#a99cff;box-shadow:0 0 0 3px #a99cff20}
+.collab-section{background:radial-gradient(circle at 18% 50%,#b4ff3a,#c8ff3d 52%,#9bdc31);color:#11150c;overflow:hidden}
+.collab-art{animation:artHover 6s ease-in-out infinite}
+.collab-circle{box-shadow:0 0 35px #8b7cff22}
+.collab-cross{filter:drop-shadow(0 8px 12px #5148e555)}
+.host-strip{background:radial-gradient(ellipse at 85% 20%,#342b69,#171827 55%,#10121b);border-top:1px solid #a99cff22;border-bottom:1px solid #a99cff22}
+.strip-star{color:#a99cff12}
+.footer{color:#c5c8d5}
+.subpage{animation:pageEnter .5s ease both}
+.team-card,.saved-row{background:linear-gradient(145deg,#1b2030,#121622);border-color:#34384b;border-radius:12px;transition:transform .25s,border-color .25s,box-shadow .25s}
+.team-card:hover,.saved-row:hover{transform:translateY(-4px);border-color:#a99cff77;box-shadow:0 14px 35px #0004}
+.dialog{background:linear-gradient(145deg,#1b2030,#111521);color:#f4f4f7;border:1px solid #45405f;border-radius:18px;box-shadow:0 25px 90px #0009}
+.dialog input,.dialog select,.dialog textarea{background:#0d111d;border-color:#373c50;color:#f4f4f7;border-radius:7px}
+.dialog input:focus,.dialog select:focus,.dialog textarea:focus{border-color:#a99cff;box-shadow:0 0 0 3px #a99cff20}
+.dialog-close{background:#2a2d40;color:#fff}
+.toast{border:1px solid #a99cff55;border-radius:10px;backdrop-filter:blur(15px)}
+@keyframes starFloat{from{background-position:0 0}to{background-position:270px -230px}}
+@keyframes heroNebula{to{transform:rotate(360deg)}}
+@keyframes heroTextIn{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+@keyframes floatBadge{0%,100%{translate:0 0}50%{translate:0 -9px}}
+@keyframes cardEnter{from{opacity:0;transform:translateY(28px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes symbolBounce{0%,100%{transform:rotate(0) scale(1)}45%{transform:rotate(-14deg) scale(1.16)}}
+@keyframes artHover{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-9px) rotate(1deg)}}
+@keyframes pageEnter{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:650px){.hero-new:before{width:330px;height:330px;right:-18%;top:30%}.event-card:hover{transform:translateY(-4px)}}
+@media(prefers-reduced-motion:reduce){.app-shell:after,.hero-new:before,.hero-copy h1,.hero-description,.hero-buttons,.visual-note,.event-card,.collab-art,.subpage{animation:none!important}.event-card:hover,.team-card:hover,.saved-row:hover{transform:none}}
