@@ -244,3 +244,16 @@ body{background:#080a13}
 .collab-section .collab-copy h2 em{color:#a99cff}
 .collab-section .collab-copy p{color:#b9bdce}
 .collab-section .collab-label{color:#d9d5ff}
+
+
+/* Cinematic photo motion for every hackathon opportunity card */
+.event-art{position:relative;overflow:hidden;isolation:isolate;min-height:190px;background:#171b2b}
+.event-art .event-picture{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1;opacity:.72;filter:saturate(.9) contrast(1.08);transform:scale(1.02);transition:transform .85s cubic-bezier(.2,.7,.2,1),filter .6s,opacity .6s}
+.event-art:before{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(115deg,#090d1dcc 0%,#11152b55 48%,#090d1d99 100%);pointer-events:none}
+.event-art .art-grid{position:absolute;inset:0;z-index:1;opacity:.22;pointer-events:none}
+.event-art .art-symbol{position:relative;z-index:2;font-size:clamp(58px,7vw,88px);text-shadow:0 8px 35px #0009;animation:photoSymbolFloat 5s ease-in-out infinite}
+.event-art .format-pill,.event-art .save-btn,.event-art .art-index{z-index:3}
+.event-card:hover .event-picture{transform:scale(1.14) rotate(1.2deg);filter:saturate(1.22) contrast(1.12);opacity:.92}
+.event-card:hover .art-symbol{transform:translateY(-5px) scale(1.08);filter:drop-shadow(0 0 18px #a99cff99)}
+@keyframes photoSymbolFloat{0%,100%{translate:0 0;rotate:-2deg}50%{translate:0 -8px;rotate:2deg}}
+@media(prefers-reduced-motion:reduce){.event-art .event-picture,.event-art .art-symbol{transition:none;animation:none}}
