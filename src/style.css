@@ -36,3 +36,12 @@ html{scroll-behavior:smooth;scroll-padding-top:90px}
 @keyframes markPulse{0%,100%{box-shadow:0 0 0 0 #7965ff00}50%{box-shadow:0 0 0 5px #7965ff13}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 @media(max-width:620px){.hero:before{right:-55%;top:-15%}.hero:after{right:-45%;top:0}.float{font-size:10px;padding:9px 11px}.f2{right:0}.f1{left:0}}
+
+/* Visible COLLABRIX launch banner */
+.launchbar{min-height:44px;padding:9px max(calc((100% - 1200px)/2),5%);display:flex;align-items:center;gap:12px;background:#eeeaff;border-bottom:1px solid #ddd5ff;color:#4c3aab;font-size:11px}
+.launchbar b{font:500 10px 'DM Mono';letter-spacing:1.2px}
+.launchbar>span:nth-of-type(2){color:#68627f}
+.launchbar button{margin-left:auto;border:0;background:#6652d6;color:white;border-radius:6px;padding:7px 11px;font-size:10px;font-weight:700}
+.live-dot{width:8px;height:8px;border-radius:50%;background:#25b879;box-shadow:0 0 0 4px #25b87922;animation:livePulse 1.8s infinite}
+@keyframes livePulse{50%{box-shadow:0 0 0 7px #25b87912}}
+@media(max-width:620px){.launchbar{padding:9px 14px;gap:8px;flex-wrap:wrap;font-size:9px}.launchbar>span:nth-of-type(2){flex:1}.launchbar button{padding:6px 8px}}
