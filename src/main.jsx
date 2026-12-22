@@ -14,6 +14,7 @@ const fmt=d=>new Date(d+'T00:00:00').toLocaleDateString('en-IN',{day:'numeric',m
 function App(){
 const[keyPulse,setKeyPulse]=useState(0);
 useEffect(()=>{const onKeyDown=()=>setKeyPulse(v=>v+1);window.addEventListener('keydown',onKeyDown);return()=>window.removeEventListener('keydown',onKeyDown)},[]);
+useEffect(()=>{const move=e=>{const x=(e.clientX/window.innerWidth-.5)*2,y=(e.clientY/window.innerHeight-.5)*2;const shell=document.querySelector('.app-shell');if(shell){shell.style.setProperty('--pointer-x',x.toFixed(3));shell.style.setProperty('--pointer-y',y.toFixed(3))}};window.addEventListener('pointermove',move,{passive:true});return()=>window.removeEventListener('pointermove',move)},[]);
 const[events,setEvents]=useState(()=>read('mc_events',seed)),[user,setUser]=useState(()=>read('mc_user',null)),[joined,setJoined]=useState(()=>read('mc_joined',[])),[saved,setSaved]=useState(()=>read('mc_saved',[])),[teams,setTeams]=useState(()=>read('mc_teams',[])),[page,setPage]=useState('Discover'),[query,setQuery]=useState(''),[category,setCategory]=useState('All'),[modal,setModal]=useState(''),[selected,setSelected]=useState(null),[mobile,setMobile]=useState(false),[toast,setToast]=useState('');
 const categories=['All','AI & Machine Learning','Web Development','FinTech','Sustainability','Healthcare','Open Innovation'];
 const nav=[['Discover',Sparkles],['Registrations',CalendarDays],['Saved',Bookmark],['Teams',Users]];
