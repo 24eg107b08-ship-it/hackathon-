@@ -48,3 +48,60 @@ body,.app-shell{background:#090b12;color:#f4f4f7}
 .black-btn:hover{background:#7868ed}.visual-note svg,.event-bottom svg,.card-link svg{color:#c8ff3d}
 .team-card>svg{color:#a99cff}.team-card button{color:#c1b7ff}.saved-icon.lime{background:#354b2a;color:#c8ff3d}.saved-icon.blue{background:#26375e;color:#9bb6ff}.saved-icon.pink{background:#512940;color:#f1a5d2}.saved-icon.orange{background:#563522;color:#ffbd83}.saved-icon.purple{background:#3a306b;color:#c4b7ff}.saved-icon.yellow{background:#55451e;color:#f7d878}
 .dialog-close{background:#292e40;color:#f4f4f7}.dialog input:focus,.dialog select:focus,.dialog textarea:focus,.search-field:focus-within{border-color:#9b8cff;box-shadow:0 0 0 2px #9b8cff22}
+
+
+/* COLLABRIX MOTION LAB — purposeful motion for discovery and collaboration */
+.hero-new{isolation:isolate}
+.hero-new:before{content:"";position:absolute;inset:-30%;z-index:0;pointer-events:none;background:radial-gradient(ellipse at 72% 42%,#7665ff2c 0,transparent 27%),radial-gradient(ellipse at 55% 80%,#c8ff3d12 0,transparent 24%);filter:blur(18px);animation:auroraDrift 14s ease-in-out infinite alternate}
+.hero-copy{animation:heroCopyIn .9s cubic-bezier(.2,.8,.2,1) both}
+.hero-copy .overline{animation:heroCopyIn .7s .1s both}
+.hero-copy h1{animation:heroCopyIn .9s .18s both}
+.hero-description{animation:heroCopyIn .9s .28s both}
+.hero-buttons{animation:heroCopyIn .9s .38s both}
+.hero-visual{perspective:900px;transform-style:preserve-3d}
+.hero-shape{animation:orbFloat 8s ease-in-out infinite, morph 12s ease-in-out infinite alternate;filter:drop-shadow(0 18px 55px #7c6bff66)}
+.shape-two{animation:orbFloatAlt 10s ease-in-out infinite,morph 12s -5s ease-in-out infinite alternate}
+.hero-star{animation:spinSlow 25s linear infinite,starPulse 4s ease-in-out infinite;filter:drop-shadow(0 0 20px #c8ff3d66)}
+.orbit-a{animation:orbitBreathe 8s ease-in-out infinite,spinSlow 30s linear infinite}.orbit-b{animation:orbitBreathe 8s -4s ease-in-out infinite,spinSlow 40s linear infinite reverse}
+.note-top{animation:floatBadge 6s ease-in-out infinite}.note-bottom{animation:floatBadge 7s -2s ease-in-out infinite}
+.visual-coord{animation:softBlink 4s ease-in-out infinite}
+.ticker{position:relative;overflow:hidden}.ticker:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#24203f,transparent 9%,transparent 91%,#24203f);opacity:.28}
+.event-card{transform-style:preserve-3d;perspective:900px;will-change:transform;position:relative;overflow:hidden;animation:cardArrive .75s cubic-bezier(.2,.75,.2,1) both}
+.event-card:nth-child(2){animation-delay:.08s}.event-card:nth-child(3){animation-delay:.16s}.event-card:nth-child(4){animation-delay:.24s}.event-card:nth-child(5){animation-delay:.32s}.event-card:nth-child(6){animation-delay:.4s}
+.event-card:before{content:"";position:absolute;inset:-1px;z-index:3;pointer-events:none;opacity:0;background:linear-gradient(115deg,transparent 20%,#ffffff18 45%,transparent 65%);transform:translateX(-120%);transition:opacity .25s}
+.event-card:hover:before{opacity:1;animation:cardShine .85s ease}
+.event-card:hover{transform:translateY(-9px) rotateX(1.5deg) rotateY(-1deg);border-color:#8e7dff;box-shadow:0 22px 55px #0007,0 0 0 1px #9b8cff35}
+.event-art:before{content:"";position:absolute;width:190px;height:190px;border:1px solid currentColor;border-radius:50%;opacity:.26;animation:artOrbit 18s linear infinite}
+.event-art:after{content:"";position:absolute;width:145px;height:145px;border:1px dashed currentColor;border-radius:50%;opacity:.3;animation:artOrbit 25s linear infinite reverse}
+.art-symbol{filter:drop-shadow(0 0 18px currentColor);animation:symbolHover 5s ease-in-out infinite}
+.event-card:hover .art-symbol{transform:rotate(-12deg) scale(1.18);filter:drop-shadow(0 0 28px currentColor)}
+.save-btn{transition:transform .25s,background .25s,color .25s}.save-btn:hover{transform:scale(1.16) rotate(12deg);background:#c8ff3d;color:#10130a}
+.card-link{transition:color .2s}.card-link:hover{color:#a99cff}
+.category-row button,.nav-links button,.host-btn,.login-btn,.lime-btn,.black-btn{transition:transform .22s ease,background .22s ease,border-color .22s ease,box-shadow .22s ease}
+.category-row button:hover{transform:translateY(-2px);border-color:#a99cff;color:#fff;box-shadow:0 5px 18px #8b7cff20}
+.black-btn:hover,.lime-btn:hover,.login-btn:hover,.host-btn:hover{transform:translateY(-3px);box-shadow:0 9px 25px #8b7cff35}
+.collab-art{perspective:800px}.collab-circle{animation:collabOrbit 26s linear infinite,orbitBreathe 7s ease-in-out infinite}.c2{animation:collabOrbit 19s linear infinite reverse,orbitBreathe 7s -3s ease-in-out infinite}.collab-cross{animation:spinSlow 22s linear infinite,starPulse 5s ease-in-out infinite}
+.strip-star{animation:spinSlow 50s linear infinite,softBlink 7s ease-in-out infinite}
+.metrics>div{animation:metricRise .7s both}.metrics>div:nth-child(2){animation-delay:.12s}.metrics>div:nth-child(3){animation-delay:.24s}.metrics>div:nth-child(4){animation-delay:.36s}
+.team-card{transition:transform .3s,border-color .3s,box-shadow .3s}.team-card:hover{transform:translateY(-6px);border-color:#8e7dff;box-shadow:0 16px 38px #0005}
+.saved-row{transition:transform .25s,border-color .25s}.saved-row:hover{transform:translateX(5px);border-color:#8e7dff}
+.logo-box{position:relative;overflow:hidden}.logo-box:after{content:"";position:absolute;inset:-50%;background:linear-gradient(110deg,transparent 35%,#ffffff80 50%,transparent 65%);transform:translateX(-100%);animation:logoSweep 5s ease-in-out infinite}
+.toast{animation:toastPop .35s cubic-bezier(.2,.8,.2,1)}
+@keyframes auroraDrift{0%{transform:translate3d(-2%,1%,0) rotate(-5deg) scale(1)}100%{transform:translate3d(3%,-2%,0) rotate(6deg) scale(1.12)}}
+@keyframes heroCopyIn{from{opacity:0;transform:translateY(24px);filter:blur(5px)}to{opacity:1;transform:translateY(0);filter:blur(0)}}
+@keyframes orbFloat{0%,100%{transform:translate3d(0,0,0) rotate(-17deg)}50%{transform:translate3d(0,-17px,18px) rotate(-7deg)}}
+@keyframes orbFloatAlt{0%,100%{transform:translate3d(0,0,0) rotate(30deg)}50%{transform:translate3d(10px,13px,-12px) rotate(42deg)}}
+@keyframes starPulse{0%,100%{opacity:.88;scale:1}50%{opacity:1;scale:1.08}}
+@keyframes orbitBreathe{0%,100%{opacity:.35}50%{opacity:.8}}
+@keyframes floatBadge{0%,100%{translate:0 0}50%{translate:0 -11px}}
+@keyframes softBlink{0%,100%{opacity:.55}50%{opacity:1}}
+@keyframes cardArrive{from{opacity:0;transform:translateY(28px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes cardShine{from{transform:translateX(-120%)}to{transform:translateX(120%)}}
+@keyframes artOrbit{to{transform:rotate(360deg)}}
+@keyframes symbolHover{0%,100%{translate:0 0;rotate:-3deg}50%{translate:0 -7px;rotate:3deg}}
+@keyframes collabOrbit{to{transform:rotate(360deg)}}
+@keyframes metricRise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+@keyframes logoSweep{0%,70%,100%{transform:translateX(-100%)}85%{transform:translateX(100%)}}
+@keyframes toastPop{from{opacity:0;transform:translate(-50%,12px) scale(.96)}to{opacity:1;transform:translate(-50%,0) scale(1)}}
+@media(max-width:650px){.hero-visual{perspective:none}.event-card:hover{transform:translateY(-4px)}.event-card:before{display:none}.hero-new:before{opacity:.65}}
+@media(prefers-reduced-motion:reduce){.hero-new:before,.hero-copy,.hero-copy .overline,.hero-copy h1,.hero-description,.hero-buttons,.hero-shape,.shape-two,.hero-star,.orbit-a,.orbit-b,.note-top,.note-bottom,.visual-coord,.event-card,.event-art:before,.event-art:after,.art-symbol,.collab-circle,.collab-cross,.strip-star,.metrics>div,.logo-box:after{animation:none!important;filter:none!important}.event-card,.team-card,.saved-row{transition:none!important}.event-card:hover,.team-card:hover,.saved-row:hover{transform:none!important}}
